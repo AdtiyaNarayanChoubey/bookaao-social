@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bookaao • Social Links</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #111111;
+      --muted: #666666;
+      --shadow: rgba(0,0,0,0.08);
+      --radius: 20px;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin:0; padding:0; background: var(--bg); color: var(--text); font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; }
+    .container {
+      max-width: 720px; margin: 0 auto; padding: 32px 20px 48px;
+      display: flex; flex-direction: column; align-items: center; justify-content: flex-start; min-height: 100dvh;
+    }
+    header { text-align: center; margin-bottom: 28px; }
+    .brand {
+      font-weight: 700; font-size: 28px; letter-spacing: 0.2px;
+    }
+    .tagline { color: var(--muted); font-size: 14px; margin-top: 6px; }
+    .grid {
+      display: grid; gap: 16px; width: 100%;
+      grid-template-columns: repeat(2, 1fr);
+      margin-top: 18px;
+    }
+    @media (min-width: 640px) {
+      .grid { grid-template-columns: repeat(4, 1fr); }
+    }
+    .card {
+      background: #fff; border-radius: var(--radius); padding: 18px 10px 14px;
+      display: flex; flex-direction: column; align-items: center; text-decoration: none;
+      box-shadow: 0 8px 24px var(--shadow);
+      transition: transform .15s ease, box-shadow .2s ease;
+      border: 1px solid #f1f1f3;
+    }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 12px 28px var(--shadow); }
+    .logo {
+      width: 64px; height: 64px; border-radius: 999px; display: grid; place-items: center; font-weight: 700; color: #fff;
+      margin-bottom: 10px;
+    }
+    .yt { background: #FF0000; }
+    .li { background: #0A66C2; }
+    .ig { background: #E1306C; }
+    .bk { background: #111111; }
+    .label { font-size: 14px; color: var(--text); }
+    footer { margin-top: auto; padding-top: 24px; font-size: 12px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">Bookaao</div>
+      <div class="tagline">Connect with us</div>
+    </header>
+
+    <section class="grid">
+      <a class="card" href="https://www.youtube.com/@bookaao" target="_blank" rel="noopener">
+        <div class="logo yt">▶</div>
+        <div class="label">YouTube</div>
+      </a>
+      <a class="card" href="https://www.linkedin.com/company/bookaao/posts/?feedView=all" target="_blank" rel="noopener">
+        <div class="logo li">in</div>
+        <div class="label">LinkedIn</div>
+      </a>
+      <a class="card" href="https://www.instagram.com/_bookaao?igsh=MWZ6NDd5b3dhemIwdg==" target="_blank" rel="noopener">
+        <div class="logo ig">IG</div>
+        <div class="label">Instagram</div>
+      </a>
+      <a class="card" href="https://bookaao.com" target="_blank" rel="noopener">
+        <div class="logo bk">B</div>
+        <div class="label">Bookaao</div>
+      </a>
+    </section>
+
+    <footer>© Bookaao</footer>
+  </div>
+</body>
+</html>
